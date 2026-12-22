@@ -149,3 +149,7 @@ If you find this project useful in your research, please consider citing:
   year={2025}
 }
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
