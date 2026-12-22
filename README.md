@@ -138,6 +138,12 @@ This work is built on many amazing research works and open-source projects, than
 - [4d-gaussian-splatting](https://github.com/fudan-zvg/4d-gaussian-splatting)
 - [Mega-SAM](https://github.com/mega-sam/mega-sam)
 
+## License
+
+This project is built upon [Gaussian-Splatting](https://github.com/graphdeco-inria/gaussian-splatting) and [diff-gaussian-rasterization](https://github.com/graphdeco-inria/diff-gaussian-rasterization) by Inria and MPII, and is therefore released under the [Gaussian-Splatting License](LICENSE). It is free for **non-commercial, research and evaluation use only**. For commercial use, please contact Inria (stip-sophia.transfert@inria.fr).
+
+Third-party components (e.g., [Mega-SAM](https://github.com/mega-sam/mega-sam), [fused-ssim](https://github.com/rahul-goel/fused-ssim)) are subject to their own licenses.
+
 ## Citation
 
 If you find this project useful in your research, please consider citing:
